@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 120px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    /* background: linear-gradient(0deg, rgba(255, 255, 255, 0.4), rgba(215, 228, 248, 0.2)); */
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 35px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+nav ul li a:hover {
+    color: rgb(82, 137, 255);
+}
+
+.logo {
+    color: rgb(255, 255, 255);
+}
+
+.logo span {
+    color: rgb(0, 0, 255);
+}
+
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(0deg, rgba(255, 255, 255, 0.466), rgba(0, 0, 0, 0.322)), url(https://res.cloudinary.com/smk2mjk/image/upload/v1679069903/banners/file_ezp3ik.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 230px 0;
+}
+
+.container-judul {
+    text-align: center;
+    color: white;
+}
+
+.container-judul h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: white;
+}
+
+.container-judul p {
+    font-size: 24px;
+    color: rgb(255, 255, 255);
+    font-weight: 500;
+    margin: 0 auto 30px auto;
+    line-height: 1.6;
+    }
+
+.btn {
+    margin-top: 50px;
+}
+
+.btn a {
+    width: 80px;
+    background: linear-gradient(0deg, rgb(14, 187, 255), rgb(30, 71, 255));
+    padding: 24px 24px;
+    text-decoration: none;
+    border-radius: 100px;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.btn a:hover {
+    background: linear-gradient(0deg, rgba(0, 0, 255, 0.7), rgba(0, 255, 255, 0.7));
+}
+
+.fasilitas {
+    padding: 60px 20px;
+    background-color: #6d6ea1;
+}
+
+.container-fasilitas {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.judul {
+    text-align: center;
+}
+
+.judul h2 {
+    font-size: 50px;
+    color: white;
+    font-weight: 800;
+    margin: 0;
+}
+
+.judul p {
+    color: white;
+    margin-bottom: 50px;
+}
+
+.grid-fasilitas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+}
+
+.card-item {
+    background: #fff;
+    padding: 30px 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    border: 1px solid #eee;
+}
+
+.card-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    border-color: #007bff;
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.card-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.card-item p {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+    .grid-fasilitas {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .grid-fasilitas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .grid-fasilitas {
+        grid-template-columns: 1fr;
+    }
+}
+
+.tentang {
+    padding: 80px 10%;
+    background: linear-gradient(130deg, blue, #6d6ea1);
+    color: white;
+    height: 400px;
+}
+
+.container-about {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about {
+    flex: 1.5;
+}
+
+.about h2 {
+    font-size: 3rem;
+    margin: 20px 0;
+}
+
+.nama {
+    color: aqua;
+}
+
+.about p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    opacity: 0.8;
+    margin-bottom: 30px;
+}
+
+footer {
+    background: linear-gradient(0deg , rgb(0, 0, 117), rgb(6, 3, 134));
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer h1 {
+    color: white;
+    font-size: 14px;
+}
